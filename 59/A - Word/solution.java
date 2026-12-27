@@ -1,4 +1,4 @@
-import java.util.*;
+import java.util.Scanner;
  
 public class Main {
     public static void main(String[] args) {
@@ -9,19 +9,36 @@ public class Main {
         int no_of_upper = 0;
         int no_of_lower = 0;
  
-        for (int i = 0; i < s.length(); i++) {
-            char ch = s.charAt(i);
+        int left = 0;
+        int right = s.length() - 1;
  
-            if (Character.isUpperCase(ch)) {
-                no_of_upper++;
+        while (left <= right) {
+            char ch1 = s.charAt(left);
+            char ch2 = s.charAt(right);
+ 
+            if (left == right) {
+                if (Character.isLowerCase(ch1)) {
+                    no_of_lower++;
+                } else {
+                    no_of_upper++;
+                }
+                break;
+            }
+ 
+            if (Character.isUpperCase(ch1) && Character.isUpperCase(ch2)) {
+                no_of_upper += 2;
+            } else if (Character.isLowerCase(ch1) && Character.isLowerCase(ch2)) {
+                no_of_lower += 2;
             } else {
                 no_of_lower++;
+                no_of_upper++;
             }
+ 
+            left++;
+            right--;
         }
  
-        if (no_of_lower == no_of_upper) {
-            s = s.toLowerCase();
-        } else if (no_of_upper > no_of_lower) {
+        if (no_of_upper > no_of_lower) {
             s = s.toUpperCase();
         } else {
             s = s.toLowerCase();
