@@ -6,13 +6,14 @@
 
 | Total Problems | Topics |
 |---|---|
-| 33 | 9 |
+| 34 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
 - [*special](#special) (1)
+- [Uncategorized](#uncategorized) (1)
 - [brute force](#brute-force) (5)
 - [dp](#dp) (1)
 - [greedy](#greedy) (7)
@@ -29,6 +30,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 158A | [Next Round](https://codeforces.com/contest/158/problem/A) | 800 | [Java 21](https://github.com/manish-upadhyay12/Codeforces-Solutions./blob/HEAD/158/A%20-%20Next%20Round/solution.java) |
+
+### Uncategorized
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2301A | [Deletion Game](https://codeforces.com/contest/2301/problem/A) | Unrated | [Java 21](https://github.com/manish-upadhyay12/Codeforces-Solutions./blob/HEAD/2301/A%20-%20Deletion%20Game/solution.java) |
 
 ### brute force
 
